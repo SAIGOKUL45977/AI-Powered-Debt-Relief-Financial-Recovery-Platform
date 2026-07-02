@@ -1,16 +1,4 @@
-# 💰 FinRelief AI — Setup Guide
-
-## ✅ Bugs Fixed
-- `datetime.utcnow()` → `datetime.now(timezone.utc)` (deprecated warning removed)
-- `@app.on_event("startup")` → `lifespan` context manager (FastAPI modern pattern)
-- Removed broken Ollama dependency → replaced with Google Gemini AI + smart fallback
-- Fixed missing `query_type` / `response` fields in `AIHistory` model
-- Added missing API routes: `/add-loan`, `/ai-negotiation-strategy`, `/ai-history`, `/generate-negotiation-email/{id}`
-- Fixed `history_service` import error (removed, inlined into routes)
-- CORS now includes all common dev ports
-- Full frontend rebuilt with startup-quality dark UI
-
----
+# 💰AI-Powered Debt Relief & Financial Recovery Platform — Setup Guide
 
 ## 🚀 Quick Start
 
